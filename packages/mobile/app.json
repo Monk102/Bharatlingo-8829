@@ -1,0 +1,33 @@
+{
+  "expo": {
+    "name": "LinguaXP",
+    "slug": "lingua-xp",
+    "version": "1.0.0",
+    "scheme": "linguaxp",
+    "orientation": "portrait",
+    "icon": "./assets/icon.png",
+    "userInterfaceStyle": "dark",
+    "newArchEnabled": true,
+    "android": {
+      "package": "com.linguaxp.app",
+      "adaptiveIcon": {
+        "foregroundImage": "./assets/icon.png",
+        "backgroundColor": "#0f1117"
+      },
+      "edgeToEdgeEnabled": true
+    },
+    "ios": {
+      "bundleIdentifier": "com.linguaxp.app",
+      "supportsTablet": true
+    },
+    "splash": {
+      "image": "./assets/splash-icon.png",
+      "resizeMode": "cover",
+      "backgroundColor": "#0f1117"
+    },
+    "extra": {
+      "apiUrl": "https://bvtag4ap7ke471679demb-preview-4200.runable.site/"
+    },
+    "plugins": ["expo-router"]
+  }
+}
